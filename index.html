@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./Css/main.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="header">
+        <div class="header-container">
+        <h1 class="header-titel">studio rental application form</h1>
+
+
+        <form>
+
+            <label>organization</label>
+            <input type="text" name="organization" placeholder="" required>
+
+             <label>main-contact</label>
+            <div class="container">
+                <input type="text" name="first-name" placeholder="first" required>
+                <input type="text" name="last-name" placeholder="last" required>
+            </div>
+
+            <label>email address</label>
+            <input type="email" name="email" placeholder="" required>
+
+            <label>please provide a brief description of your rental request</label>
+            <textarea rows="3" name="description" placeholder="" required></textarea>
+
+            <label>start date</label>
+            <input type="date" name="start-date" placeholder="MM/DD/YYYY" required>
+
+             <label>end date</label>
+             <input type="date" name="end-date" placeholder="MM/DD/YYYY" required>
+
+             <button type="submit">submit</button>
+        </form>
+        </div>
+    </div>
+</body>
+</html>

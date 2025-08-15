@@ -1,0 +1,94 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    color: #56ff23;
+    padding: 40px;
+}
+
+.header {
+    text-transform: capitalize;
+    background-image: url(../images/rasm.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    width: 100%;
+    height: 100vh;
+    padding: 40px;
+    position: fixed;
+}
+.header-titel {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #6ff568;
+    font-size: 70px;
+}
+
+form {
+    width: 1800px;
+    display: flex;
+    margin-left: 30%;
+    flex-direction: column;
+    gap: 40px;
+}
+
+label {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #6ff568;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+textarea {
+    width: 100%;
+    padding: 50px;
+    border: none;
+    border-radius: 10px;
+    font-size: 25px;
+    background-color: #aacbc670;
+    box-shadow: 10px 10px 10px 10px rgb(217, 255, 0);
+    animation: colorfulShadow 3.5s infinite alternate;
+}
+@keyframes colorfulShadow {
+        0% {
+            box-shadow: 0 0 10px #0051ff, 0 0 20px #0051ff;
+        }
+        25% {
+            box-shadow: 0 0 15px #00ff00, 0 0 30px #00ff00fb;
+        }
+        50% {
+            box-shadow: 0 0 20px #00b3ff, 0 0 40px #00b3ff;
+        }
+        75% {
+            box-shadow: 0 0 15px #ff00ff, 0 0 30px #ff00ff;
+        }
+        100% {
+            box-shadow: 0 0 10px #ffff00, 0 0 20px #ffff00;
+        }
+    }
+textarea {
+    resize: vertical;
+}
+
+.container {
+    display: flex;
+    gap: 10px;
+}
+
+.container-input {
+    width: 100%;
+}
+
+button {
+    width: 100%;
+    padding: 40px;
+    border: none;
+    border-radius: 10px;
+    font-size: 30px;
+    background-color: #cbaabf64;
+    text-transform: capitalize;
+    margin-top: 60px;
+    box-shadow: 10px 10px 10px 10px rgb(217, 255, 0);
+    animation: colorfulShadow 3.5s infinite alternate;
+}
